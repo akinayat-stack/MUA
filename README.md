@@ -21,6 +21,12 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
+## Figma prototype
+
+The interactive, dependency-free implementation of the linked 47-screen Figma file is available at [prototype.html](./prototype.html). Open it directly in a browser or use the local server above and visit `http://localhost:8000/prototype.html`.
+
+The prototype includes client booking and account flows, artist workspace pages, admin demo pages, and a screen directory. Demo data is stored in browser local storage; authentication, submissions, and administrative actions are simulated and do not connect to a backend.
+
 ## Project structure
 
 ```text
@@ -29,6 +35,10 @@ Then visit `http://localhost:8000`.
 ├── script.js           # Search, filters, navigation, and interactions
 ├── styles.css          # Layout, components, and responsive styles
 ├── assets/             # Images and interface icons
+├── prototype.html      # Independent Figma screen prototype
+├── prototype.js        # Prototype navigation and interactive demo state
+├── prototype.css       # Responsive Figma-inspired styling
+├── prototype-assets/   # Local Figma images and icons
 └── README.md
 ```
 
