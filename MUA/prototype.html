@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9f5">
+    <meta name="description" content="MUA makeup artist discovery and booking prototype">
+    <title>MUA — Your face, your rules.</title>
+    <link rel="stylesheet" href="prototype.css">
+    <script src="prototype.js" defer></script>
+  </head>
+  <body>
+    <div id="app-root"></div>
+    <p class="status-message" id="status-message" role="status" aria-live="polite" hidden></p>
+    <dialog class="screen-directory" id="screen-directory" aria-labelledby="directory-title">
+      <div class="directory-header">
+        <div>
+          <p class="eyebrow">MUA DEMO</p>
+          <h2 id="directory-title">All 47 screens</h2>
+        </div>
+        <button class="icon-button" type="button" aria-label="Close screen list" data-action="close-directory">×</button>
+      </div>
+      <label class="field-label" for="screen-filter">Find a screen</label>
+      <input id="screen-filter" type="search" placeholder="Search screens">
+      <div class="directory-list" id="directory-list"></div>
+    </dialog>
+  </body>
+</html>
